@@ -228,8 +228,12 @@ runs out no longer stops it — it picks its next domain itself, from the
 code that has changed most since its last look there, and a hand-written
 list entry still goes first; it did so four nights running, but two
 passes in a row with no findings still pause it, and on 2026-12-03 they
-did, so it is paused again until that pause is changed to lift as well)
-— all its findings are leads, which a session verifies against the
+did, so it paused again; later that day the pause was changed too — an
+empty pass on a domain it picked itself now only cools that domain and
+never counts toward a pause, only empty passes on hand-written list
+entries do, and the old pause lifts at its next run, since its list is
+used up; a domain that is only tests now waits behind every domain of
+code) — all its findings are leads, which a session verifies against the
 files, and where it can by running a counter-example, before anything is
 edited. The same night the mind keeps its models current: since
 2026-10-08 it reads which models each vendor offers, and since
