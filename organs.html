@@ -392,7 +392,11 @@ until Codex’s plan ended on 2026-11-17, Codex sessions in the vault woke
 through the same reflex and run research_fetch_gate.py,
 agent_spawn_gate.py and commit_gate.py before tools act, through one
 shim, so choosing another vendor’s model did not change which rules
-bind.</li>
+bind. Since then Grok does the non-talk work, and it does not run these
+hooks: its launcher puts every run on a sandbox profile instead — writes
+only inside its workspace, the private room denied at the kernel — and
+the launcher commits nothing; a Grok build reaches the main line only
+through a review on the other vendor and a lead’s acceptance.</li>
 <li><strong>After tools act:</strong> page_hygiene_gate.py repairs
 update dates after edits; reflex_dispatch.sh runs after shell commands,
 alongside code_review_dispatch.py, which dispatches review after
@@ -427,7 +431,10 @@ decided by location, from a short readable list) and it is
 <strong>checked once, at birth</strong>, against the built vault, with a
 human signing it off. A protection that fires continuously against a
 copy nobody uses is not worth its cost; a protection that fires at the
-only moment anything actually leaves is.</p>
+only moment anything actually leaves is. That moment is a clone’s birth;
+the persona platform is the other way genome leaves, and there the
+platform release’s own ship list decides, and a person’s genome copy is
+replaced whole whenever the release changes (see Heredity).</p>
 <h3 id="the-shepherd-sweep">The Shepherd sweep</h3>
 <p>A between-session reflex that watches the mind’s open ideas for
 stalls, resurfacings, and contradictions — the “nothing gets lost”
