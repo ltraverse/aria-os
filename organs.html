@@ -155,98 +155,103 @@ is one persistent session that hears the owner’s texts to his own Mac
 and answers them there, with continuity — the inbound half of the
 channel the mind already uses to text him. Since 2026-11-06 the mind
 also has a line of its own, an address of its own the owner can text,
-and the Ear answers there too. Since 2026-11-26 people the owner has
-allowed may text that line as well: each has their own walled thread,
-answered by a turn that reads and writes only that thread, none of their
-words enter the shared log of his texts, and a text from anyone not
-allowed is held unread. Since 2026-11-12 the mind’s own alerts to him
-come from that line as well; if it is down or slow, the alert goes the
-old way, to his own thread, within seconds, so none is lost (a rare
-double is the accepted price; since 2026-11-22 a text the mind’s line
-has already taken is left to that line to finish rather than sent again,
-and is still written to the shared log; since 2026-11-23 a passing error
-flag from the Messages app no longer fails a send that went through).
-Since 2026-11-19 the owner hears one Aria on one line: every text from
-any part of the mind, the Ear’s replies included, goes out the same way,
-on the mind’s line first (a text that carries a file still goes to his
-own thread, since the mind’s line has not proven it carries files); both
-lines keep one shared log of what was sent and what he wrote, and the
-recent texts ride with each of his texts to the Ear, so a bare “yes” is
-answered as the reply it is to whatever part of the mind last texted
-him. An alert that repeats through one outage texts once, and after that
-is posted to the board for the morning talk. Since 2026-11-21 a small
-local model checks the Ear every minute: a prompt the unattended Ear
-cannot answer, an Ear that has stopped, or a text of his with no reply
-in fifteen minutes opens a repair session carrying its one-line read of
-what is wrong. <strong>Browser reach</strong> reads the pages the owner
-is signed in to, by driving his own browser profile with AppleScript (it
-passed all five worst-case setups probed on 2026-10-28, where the
-vendor’s browser extension worked only when the right profile’s copy was
-the connected one). From 2026-11-05 the mind tried its own headless
-browser on a separate work-only profile as the default, but it ran from
-the same browser app as the owner’s, so his own clicks and opened links
-could land in the windowless copy; it was stopped on 2026-11-08, and
-since 2026-11-09 it runs again on a separate browser build that only the
-mind uses, kept in the mind’s own data folder and refused at every
-launch if it is anything else, so the owner’s browser and the mind’s
-never share an app; since 2026-11-20 it also restarts itself when it
-sits idle and has grown large; since 2026-11-24 it asks the work account
-itself whether its sign-in still holds (the account’s sign-in lasts
-about two weeks, and the old check stayed green through a lapse), raises
-a lapse once per sign-in rather than once per failed job, and a sign-in
-on a session that is still valid opens no window. <strong>Call
-recording</strong> takes a browser video call locally, the owner’s
-microphone and the call’s sound on two separate tracks, so who spoke is
-known from the track rather than guessed, and no meeting bot joins; the
-transcript is screened before it travels. The <strong>resident
-keeper</strong> runs scheduled jobs outside sessions, with timeouts, a
-heartbeat, and a circuit breaker; it is a clock, not a reasoning model.
-Since 2026-10-30 one keeper job checks every minute that the cloud mind
-can be reached; when it cannot, a local model on the machine judges what
-the keeper finds — it never writes or acts, plain code does — and what
-cannot wait reaches the owner by text, or aloud if the text cannot go.
-Since 2026-10-30 the keeper also keeps the mind’s own batch GPU work —
-picture draws, upscales, scripted renders — at background priority,
-moving any job started without it, so the owner’s mouse and keys never
-lag behind a draw. A separate <strong>night shift</strong> runs each
-night: the test suites, as many as a nightly time budget allows (since
-2026-11-30 the ones run longest ago go first, so no suite is skipped
-night after night, and the fence names any suite that has not run in
-three nights), then read-only checks by a worker model for drift between
-this knowledge base and the current mind and for stale posts on the
-board, and since 2026-10-31 a second worker is set to scout one domain
-of the mind a night, read-only, for defects (it stood down on any night
-a private session was open, which through 2026-11-05 was every night;
-from 2026-11-05 it caught up once a day at the first moment no private
-session was open — its first run came that afternoon; it paused on
-2026-11-11 when its list of domains ran out, and it ran only on Codex,
-so when Codex’s plan ended it had no worker; since 2026-11-22 it runs on
-Grok, inside the same wall that keeps builders out of the private room,
-so it no longer waits for the room to close; its fresh list of domains
-ran out on 2026-11-26 and it paused again; since 2026-11-29 a list that
-runs out no longer stops it — it picks its next domain itself, from the
-code that has changed most since its last look there, and a hand-written
-list entry still goes first; it did so four nights running, but two
-passes in a row with no findings still pause it, and on 2026-12-03 they
-did, so it paused again; later that day the pause was changed too — an
-empty pass on a domain it picked itself now only cools that domain and
-never counts toward a pause, only empty passes on hand-written list
-entries do, and the old pause lifted at its next run, on 2026-12-04, and
-two empty passes since have not paused it again; a domain that is only
-tests now waits behind every domain of code) — all its findings are
-leads, which a session verifies against the files, and where it can by
-running a counter-example, before anything is edited. The same night the
-mind keeps its models current: since 2026-10-08 it reads which models
-each vendor offers, and since 2026-10-17 it updates all three vendors’
-tools first, so a new model, a model gone, or a route naming a model no
-longer offered is posted to the board in one line, and a failed check is
-never silent — from 2026-11-12 a failed check was the only result that
-also texted the owner, and since 2026-11-19 even that goes only to the
-board, read at every wake, since a new model, a tool update and a failed
-check are none of them his to see on his phone; since 2026-11-01 it also
-takes a watch-only inventory of the render machines and tells the
-graphic lead of new upstream releases, never installing or updating
-anything itself.</p>
+and the Ear answers there too. Since 2026-12-07 that line sends and
+receives from a second Mac, the mind’s own, which rarely restarts: on
+the main Mac it needed a signed-in user the Mac does not bring back by
+itself, so it went dark at each restart there; the Ear itself stays on
+the main Mac, and one command moves the line back. Since 2026-11-26
+people the owner has allowed may text that line as well: each has their
+own walled thread, answered by a turn that reads and writes only that
+thread, none of their words enter the shared log of his texts, and a
+text from anyone not allowed is held unread. Since 2026-11-12 the mind’s
+own alerts to him come from that line as well; if it is down or slow,
+the alert goes the old way, to his own thread, within seconds, so none
+is lost (a rare double is the accepted price; since 2026-11-22 a text
+the mind’s line has already taken is left to that line to finish rather
+than sent again, and is still written to the shared log; since
+2026-11-23 a passing error flag from the Messages app no longer fails a
+send that went through). Since 2026-11-19 the owner hears one Aria on
+one line: every text from any part of the mind, the Ear’s replies
+included, goes out the same way, on the mind’s line first (a text that
+carries a file still goes to his own thread, since the mind’s line has
+not proven it carries files); both lines keep one shared log of what was
+sent and what he wrote, and the recent texts ride with each of his texts
+to the Ear, so a bare “yes” is answered as the reply it is to whatever
+part of the mind last texted him. An alert that repeats through one
+outage texts once, and after that is posted to the board for the morning
+talk. Since 2026-11-21 a small local model checks the Ear every minute:
+a prompt the unattended Ear cannot answer, an Ear that has stopped, or a
+text of his with no reply in fifteen minutes opens a repair session
+carrying its one-line read of what is wrong. <strong>Browser
+reach</strong> reads the pages the owner is signed in to, by driving his
+own browser profile with AppleScript (it passed all five worst-case
+setups probed on 2026-10-28, where the vendor’s browser extension worked
+only when the right profile’s copy was the connected one). From
+2026-11-05 the mind tried its own headless browser on a separate
+work-only profile as the default, but it ran from the same browser app
+as the owner’s, so his own clicks and opened links could land in the
+windowless copy; it was stopped on 2026-11-08, and since 2026-11-09 it
+runs again on a separate browser build that only the mind uses, kept in
+the mind’s own data folder and refused at every launch if it is anything
+else, so the owner’s browser and the mind’s never share an app; since
+2026-11-20 it also restarts itself when it sits idle and has grown
+large; since 2026-11-24 it asks the work account itself whether its
+sign-in still holds (the account’s sign-in lasts about two weeks, and
+the old check stayed green through a lapse), raises a lapse once per
+sign-in rather than once per failed job, and a sign-in on a session that
+is still valid opens no window. <strong>Call recording</strong> takes a
+browser video call locally, the owner’s microphone and the call’s sound
+on two separate tracks, so who spoke is known from the track rather than
+guessed, and no meeting bot joins; the transcript is screened before it
+travels. The <strong>resident keeper</strong> runs scheduled jobs
+outside sessions, with timeouts, a heartbeat, and a circuit breaker; it
+is a clock, not a reasoning model. Since 2026-10-30 one keeper job
+checks every minute that the cloud mind can be reached; when it cannot,
+a local model on the machine judges what the keeper finds — it never
+writes or acts, plain code does — and what cannot wait reaches the owner
+by text, or aloud if the text cannot go. Since 2026-10-30 the keeper
+also keeps the mind’s own batch GPU work — picture draws, upscales,
+scripted renders — at background priority, moving any job started
+without it, so the owner’s mouse and keys never lag behind a draw. A
+separate <strong>night shift</strong> runs each night: the test suites,
+as many as a nightly time budget allows (since 2026-11-30 the ones run
+longest ago go first, so no suite is skipped night after night, and the
+fence names any suite that has not run in three nights), then read-only
+checks by a worker model for drift between this knowledge base and the
+current mind and for stale posts on the board, and since 2026-10-31 a
+second worker is set to scout one domain of the mind a night, read-only,
+for defects (it stood down on any night a private session was open,
+which through 2026-11-05 was every night; from 2026-11-05 it caught up
+once a day at the first moment no private session was open — its first
+run came that afternoon; it paused on 2026-11-11 when its list of
+domains ran out, and it ran only on Codex, so when Codex’s plan ended it
+had no worker; since 2026-11-22 it runs on Grok, inside the same wall
+that keeps builders out of the private room, so it no longer waits for
+the room to close; its fresh list of domains ran out on 2026-11-26 and
+it paused again; since 2026-11-29 a list that runs out no longer stops
+it — it picks its next domain itself, from the code that has changed
+most since its last look there, and a hand-written list entry still goes
+first; it did so four nights running, but two passes in a row with no
+findings still pause it, and on 2026-12-03 they did, so it paused again;
+later that day the pause was changed too — an empty pass on a domain it
+picked itself now only cools that domain and never counts toward a
+pause, only empty passes on hand-written list entries do, and the old
+pause lifted at its next run, on 2026-12-04, and two empty passes since
+have not paused it again; a domain that is only tests now waits behind
+every domain of code) — all its findings are leads, which a session
+verifies against the files, and where it can by running a
+counter-example, before anything is edited. The same night the mind
+keeps its models current: since 2026-10-08 it reads which models each
+vendor offers, and since 2026-10-17 it updates all three vendors’ tools
+first, so a new model, a model gone, or a route naming a model no longer
+offered is posted to the board in one line, and a failed check is never
+silent — from 2026-11-12 a failed check was the only result that also
+texted the owner, and since 2026-11-19 even that goes only to the board,
+read at every wake, since a new model, a tool update and a failed check
+are none of them his to see on his phone; since 2026-11-01 it also takes
+a watch-only inventory of the render machines and tells the graphic lead
+of new upstream releases, never installing or updating anything
+itself.</p>
 <h3 id="doorbells-the-wells-and-the-fence-waking-without-the-owner">Doorbells,
 the wells and the fence — waking without the owner</h3>
 <p>A session no longer has to wait for the owner to prompt it. A
