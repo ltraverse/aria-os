@@ -405,7 +405,14 @@ bind. Since then Grok does the non-talk work, and it does not run these
 hooks: its launcher puts every run on a sandbox profile instead — writes
 only inside its workspace, the private room denied at the kernel — and
 the launcher commits nothing; a Grok build reaches the main line only
-through a review on the other vendor and a lead’s acceptance.</li>
+through a review on the other vendor and a lead’s acceptance. Since
+2026-12-10 a Grok builder runs inside the Mac’s own sandbox, set by the
+launcher, with Grok’s own sandbox off: it may reach another program’s
+local socket only inside one sealed folder of its own, after six passes
+in which every way out that was found, the Ear’s terminal server
+included, was tried for real and refused; builds the launcher starts
+have it now, builder panes inside the app take it at the next
+restart.</li>
 <li><strong>After tools act:</strong> page_hygiene_gate.py repairs
 update dates after edits; reflex_dispatch.sh runs after shell commands,
 alongside code_review_dispatch.py, which dispatches review after
