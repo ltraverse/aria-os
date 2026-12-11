@@ -411,8 +411,12 @@ launcher, with Grok’s own sandbox off: it may reach another program’s
 local socket only inside one sealed folder of its own, after six passes
 in which every way out that was found, the Ear’s terminal server
 included, was tried for real and refused; builds the launcher starts
-have it now, builder panes inside the app take it at the next
-restart.</li>
+have it now, builder panes inside the app take it at the next restart.
+Two more holes were found the same day and closed by evening (3.73.5,
+3.73.6): a builder can no longer mount a disk image over a folder, nor
+eject a drive, attach one under the drive folder or take a drive’s name;
+and the backup writers and the fence now check a drive by its recorded
+disk identity, not its name.</li>
 <li><strong>After tools act:</strong> page_hygiene_gate.py repairs
 update dates after edits; reflex_dispatch.sh runs after shell commands,
 alongside code_review_dispatch.py, which dispatches review after
