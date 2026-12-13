@@ -416,7 +416,10 @@ Two more holes were found the same day and closed by evening (3.73.5,
 3.73.6): a builder can no longer mount a disk image over a folder, nor
 eject a drive, attach one under the drive folder or take a drive’s name;
 and the backup writers and the fence now check a drive by its recorded
-disk identity, not its name.</li>
+disk identity, not its name. Since 2026-12-13 (3.73.8) a new mind’s
+setup checks its backup drive the same way, and refuses a family
+member’s own drive or a disk image as a backup drive; it reaches the
+running app at its next restart.</li>
 <li><strong>After tools act:</strong> page_hygiene_gate.py repairs
 update dates after edits; reflex_dispatch.sh runs after shell commands,
 alongside code_review_dispatch.py, which dispatches review after
