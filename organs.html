@@ -361,11 +361,14 @@ also tidies up after the mind: a finished doorbell pane ends itself
 (never one the owner or another session spoke into, never a talk pane,
 and its transcript is kept; if its last reply ended on a question, that
 question is carried to the morning talk), files left uncommitted for
-over a day are traced to the session that wrote them, and a helper that
-died is named with what it was waiting on. Since 2026-10-19 the sessions
-carry the same discipline themselves: each ends every pane it opened
-once that work is done, and none closes while one is still open and not
-handed on in writing to whoever carries it next.</p>
+over a day are traced to the session that wrote them (since 2026-12-27
+the machine’s own busy logs no longer wait on a session: a small job
+commits them by name every four hours, and stands aside while a merge is
+open), and a helper that died is named with what it was waiting on.
+Since 2026-10-19 the sessions carry the same discipline themselves: each
+ends every pane it opened once that work is done, and none closes while
+one is still open and not handed on in writing to whoever carries it
+next.</p>
 <h2 id="the-core-loop">The core loop</h2>
 <h3 id="the-funnel">The funnel</h3>
 <p>Not an organ so much as <em>the mind itself operating</em>: reading
